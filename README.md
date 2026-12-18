@@ -1,6 +1,6 @@
 # HyperTrack iOS SDK
 ![GitHub](https://img.shields.io/github/license/hypertrack/sdk-ios?color=orange)
-[![iOS SDK](https://img.shields.io/github/v/release/hypertrack/sdk-ios?label=iOS%20SDK)](https://cocoapods.org/pods/HyperTrack)
+[![iOS SDK](https://img.shields.io/github/v/release/hypertrack/sdk-ios?label=iOS%20SDK)](https://github.com/hypertrack/sdk-ios/releases)
 
 [HyperTrack](https://www.hypertrack.com) lets you add live location tracking to your mobile app.
 

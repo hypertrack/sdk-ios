@@ -3,7 +3,7 @@
 import PackageDescription
 
 let name = "HyperTrack"
-let version = "5.15.0"
+let version = "5.16.0"
 
 let package = Package(
   name: name,
@@ -14,7 +14,7 @@ let package = Package(
       name: name,
       url:
         "https://github.com/hypertrack/sdk-ios/releases/download/\(version)/\(name).xcframework.zip",
-      checksum: "9507b8a51ce96be1e43fd22a41fa3122938a55d570af8a3a7f304c7523d81bb4"
+      checksum: "3d9433d6b6d8c81ca7ec9ab7f2e5c2c1235e2aba3e38a27f63445c72186a558f"
     )
   ],
   swiftLanguageVersions: [.v5]
